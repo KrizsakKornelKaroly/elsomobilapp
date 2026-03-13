@@ -1,8 +1,12 @@
-import { Text, View, Button, StyleSheet, Alert} from "react-native";
+import { Text, View, Button, Alert } from "react-native";
+import Navbar from "./components/navbar";
+import Footer from "./components/footer";
 
 export default function Index() {
   return (
     <>
+      <Navbar />  
+
       <View
         style={{
           flex: 1,
@@ -41,20 +45,9 @@ export default function Index() {
         </View>
 
       </View>
+
+      <Footer />
     </>
   );
 }
 
-const styles = StyleSheet.create({
-  szoveg: {
-    fontFamily: "Arial",
-    fontSize: 24,
-    fontWeight: "bold",
-    color: "darkblue"
-  },
-  szoveg2: {
-    fontFamily: "Arial",
-    fontSize: 18,
-    color: "darkgreen"
-  }
-}); 
